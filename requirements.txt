@@ -1,0 +1,7 @@
+langchain
+langchain-core
+langchain-huggingface
+huggingface_hub
+streamlit
+python-dotenv
+langchain-groq
